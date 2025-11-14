@@ -1,0 +1,1 @@
+<?php header('Location: pages/kue_balokkkk/index.html'); exit; ?>
